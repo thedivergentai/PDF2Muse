@@ -242,7 +242,7 @@ def _uploaded_file_path(file_obj: object) -> str:
 
 
 def convert_pdf(
-    pdf_file: gr.File,
+    pdf_file: str,
     deskew: bool = True,
     use_tf: bool = False,
     musescore_path: Optional[str] = None,
